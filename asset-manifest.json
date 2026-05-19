@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/bukukas/static/css/main.e6c13ad2.css",
+    "main.js": "/bukukas/static/js/main.dfd84c6a.js",
+    "static/js/453.ae568f42.chunk.js": "/bukukas/static/js/453.ae568f42.chunk.js",
+    "index.html": "/bukukas/index.html",
+    "main.e6c13ad2.css.map": "/bukukas/static/css/main.e6c13ad2.css.map",
+    "main.dfd84c6a.js.map": "/bukukas/static/js/main.dfd84c6a.js.map",
+    "453.ae568f42.chunk.js.map": "/bukukas/static/js/453.ae568f42.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.dfd84c6a.js"
+  ]
+}
